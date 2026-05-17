@@ -1,0 +1,13 @@
+run_tag	capture_to_publish_p95_ms	capture_to_publish_p99_ms	capture_to_process_p95_ms	process_to_publish_p95_ms	publish_period_p95_ms	rows_total	status	description
+3553564	36.699	49.498	36.694	0.011	135.171	1967	keep	baseline
+6e1dbc0	31.427	38.282	31.422	0.009	133.579	1967	keep	model_complexity=0
+98ddfec	31.531	38.161	31.526	0.008	134.262	1967	discard	resize 320x240 + buffersize=1
+46127ed	31.154	35.138	31.150	0.006	134.338	1967	keep	native 320x240 capture
+4a8283b	31.066	35.608	31.062	0.006	133.228	1967	discard	native 320x240 + buffersize=1
+12bdd83	30.859	34.478	30.853	0.006	133.931	1967	keep	native 160x120 capture
+63b043b	31.095	33.633	31.091	0.006	133.980	1967	discard	MJPEG 160x120 30fps
+9df4c58	31.925	34.262	31.916	0.007	131.413	1967	discard	max_num_hands=1
+378f3a7	31.285	34.648	31.278	0.006	132.813	1967	discard	resize 192x192 before MediaPipe
+3221885	30.799	34.689	30.794	0.006	133.303	1967	keep	explicit 640x360 YUYV
+0c9dd5c	16.139	17.660	16.134	0.006	96.782	8794	crash	dedicated capture thread (race on cleanup)
+cb197ac	16.045	17.431	16.040	0.006	96.802	8814	keep	dedicated capture thread + clean shutdown

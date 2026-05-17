@@ -1,0 +1,50 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1776271679.528025   66658 gl_context_egl.cc:85] Successfully initialized EGL. Major : 1 Minor: 5
+I0000 00:00:1776271679.530514   66695 gl_context.cc:357] GL version: 3.2 (OpenGL ES 3.2 Mesa 23.2.1-1ubuntu3.1~22.04.3), renderer: AMD Radeon RX 6600 (navi23, LLVM 15.0.7, DRM 3.57, 6.8.0-107-generic)
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+W0000 00:00:1776271679.538373   66684 inference_feedback_manager.cc:114] Feedback manager requires a model with a single signature inference. Disabling support for feedback tensors.
+W0000 00:00:1776271679.544500   66683 inference_feedback_manager.cc:114] Feedback manager requires a model with a single signature inference. Disabling support for feedback tensors.
+Collecting for 120 s → /tmp/teleop_latency_trace.jsonl
+  4/120s  rows=300  fps=72.6
+  8/120s  rows=600  fps=73.1
+  12/120s  rows=900  fps=73.3
+  16/120s  rows=1200  fps=73.5
+  20/120s  rows=1500  fps=73.5
+  24/120s  rows=1800  fps=73.6
+  29/120s  rows=2100  fps=73.6
+  33/120s  rows=2400  fps=73.5
+  37/120s  rows=2700  fps=73.4
+  41/120s  rows=3000  fps=73.4
+  45/120s  rows=3300  fps=73.5
+  49/120s  rows=3600  fps=73.4
+  53/120s  rows=3900  fps=73.4
+  57/120s  rows=4200  fps=73.4
+  61/120s  rows=4500  fps=73.5
+  65/120s  rows=4800  fps=73.5
+  69/120s  rows=5100  fps=73.5
+  73/120s  rows=5400  fps=73.5
+  78/120s  rows=5700  fps=73.5
+  82/120s  rows=6000  fps=73.5
+  86/120s  rows=6300  fps=73.5
+  90/120s  rows=6600  fps=73.5
+  94/120s  rows=6900  fps=73.5
+  98/120s  rows=7200  fps=73.5
+  102/120s  rows=7500  fps=73.5
+  106/120s  rows=7800  fps=73.4
+  110/120s  rows=8100  fps=73.4
+  114/120s  rows=8400  fps=73.4
+  118/120s  rows=8700  fps=73.5
+Done. rows_written=8814
+=== Teleop Latency Benchmark ===
+rows_total:      8814
+tracked_ratio:   0.0%
+publish_ratio:   14.9%
+
+capture_to_process_ms: count=8814 mean=13.58 p50=13.15 p95=16.04 p99=17.43 max=71.35 ms
+process_to_publish_ms: count=8814 mean=0.00 p50=0.00 p95=0.01 p99=0.01 max=0.03 ms
+capture_to_publish_ms: count=8814 mean=13.59 p50=13.15 p95=16.04 p99=17.43 max=71.37 ms
+publish_period_ms: count=1313 mean=91.35 p50=92.20 p95=96.80 p99=98.41 max=100.38 ms
+
+recommendations:
+- Vision stage dominates p95 latency. Lower camera resolution, increase MediaPipe tracking confidence stability, or move capture/process to a dedicated thread.
+results_tsv: /home/yaelle/code/teleop_ws/autoresearch/results.tsv

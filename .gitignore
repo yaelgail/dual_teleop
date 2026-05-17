@@ -1,0 +1,9 @@
+build/
+install/
+log/
+docs/
+teleop-env/
+autoresearch/.venv/
+autoresearch/.env
+**/__pycache__/
+*.pyc
